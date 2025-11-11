@@ -1,0 +1,186 @@
+/* Main Styles */
+
+body {
+    margin: 0rem;
+    padding: 0rem;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 0, 234, 0.449);    
+}
+
+/*
+prefers-color-scheme returns the user requested color scheme either being light or dark
+Docs: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme 
+*/
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: rgb(60, 81, 103);
+    color: white;
+  }
+  #hamburger-content {
+    background-color: dimgray;
+  }
+  #hamburger-content a {
+    background-color: black;
+
+  }
+}
+
+
+/* Navbar Styles */
+
+#nav-component {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+#hamburger-menu {
+    margin: 1rem;
+}
+
+#hamburger-content {
+    display: none;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: dimgray;
+    border-radius: 20px;
+}
+
+#hamburger-content a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    padding: 1rem;
+    color: white;
+    background-color: rgb(93, 88, 234);
+    border-radius: 20px;
+}
+
+#hamburger-button {
+    margin: 1rem;
+    padding: 1rem;
+}
+
+#hamburger-button span {
+    display:block;
+    margin: 2px; 
+    width: 24px; 
+    height: 3px; 
+    background-color: black;
+}
+
+#bar {
+    display: flex;
+    min-width: 100vw;
+    height: 2px;
+    background-color: black;
+}
+
+/* Landing Page Styles */
+
+#landing-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 2rem;
+    min-height: 50vh;
+}
+
+/* Contact Styles */
+
+#contact-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+#contact-page table {
+    width: 90vw;
+    border: 1px solid;
+}
+
+#contact-page table tr th {
+    text-align: center;
+    padding: .5rem;
+    border-bottom: 1px solid;
+
+}
+
+#contact-page table tr td {
+    padding: .5rem;
+}
+
+/* Portfolio Styles */
+
+#portfolio-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+
+#portfolio-image {
+    border-radius: 20px;
+    padding: 1rem;
+    margin: 1rem
+}
+
+.fullscreen-image {
+    display: flex;
+    flex-direction: column;
+    min-width: 75%;
+    min-height: 75%;
+}
+
+/* Terms of Service Styles */
+#tos-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Price Styles */
+
+#price-table {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#price-table table {
+    width: 90vw;
+    border: 1px solid;
+}
+
+#price-table table tr th {
+    text-align: center;
+    padding: .5rem;
+
+}
+
+#price-table table tr td {
+    text-align: center;
+    padding: .5rem;
+}
+
+/* Footer Styles */
+
+#footer {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 1rem;
+    margin: 1rem;
+}

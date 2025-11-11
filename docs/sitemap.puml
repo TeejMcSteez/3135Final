@@ -1,0 +1,31 @@
+@startuml ACDSitemap
+left to right direction
+rectangle Home
+rectangle Portfolio
+rectangle Schedule
+rectangle TOS
+rectangle About
+rectangle Pricing
+rectangle " 📧 clarydalexis+acdphotos@gmail.com" as email
+rectangle " 🌐 https://www.instagram.com/acd_.photographyy" as Insta
+
+folder "Portfolio" as Portfolio {
+
+    folder "Thumbnails" {
+        rectangle "Photo N (thumb)" as ThumbN
+    }
+
+    folder "Fullscreen" {
+        rectangle "Photo N Fullscreen" as FullN
+    }
+}
+Home --> Portfolio
+Home --> Schedule
+Schedule --> email
+Home --> TOS
+Home --> Pricing
+Portfolio --> About
+Portfolio --> Insta
+
+ThumbN --> FullN : "click -> fullscreen"
+@enduml
