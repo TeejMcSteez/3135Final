@@ -18,7 +18,7 @@ function populateImages() {
     imgs.forEach((img, index) => {
     display.innerHTML += `
         <a onclick="fullscreenImage(${index})">
-            <img id="portfolio-image" src="${img}" alt="image_${index}" height="500px" width="500px">
+            <img id="portfolio-image" src="${img}" alt="image_${index}" height="250px" width="250px">
         </a>
     ` ;
     });
@@ -31,7 +31,7 @@ function fullscreenImage(index) {
     isClicked = true;
     const displayHTML = `
         <div class="fullscreen-image">
-            <img id="portfolio-image" src="${imgs[index]}" alt="image_${index}" height="1200px" width1200500px">
+            <img id="portfolio-image" src="${imgs[index]}" alt="image_${index}" height="400px" width="400px">
             <button onclick="populateImages()">Exit</button>
         </div>
     `;

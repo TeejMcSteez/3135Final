@@ -26,6 +26,13 @@ Docs: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-sche
   }
 }
 
+@media (min-width: 992px) {
+    .portfolio-image {
+        width: 100%;
+        height: auto;
+    }
+}
+
 
 /* Navbar Styles */
 
@@ -138,6 +145,8 @@ Docs: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-sche
 .fullscreen-image {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     min-width: 75%;
     min-height: 75%;
 }
