@@ -120,11 +120,11 @@ Docs: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-sche
 #contact-page table tr th {
     text-align: center;
     padding: .5rem;
-    border-bottom: 1px solid;
 
 }
 
 #contact-page table tr td {
+    text-align: center;
     padding: .5rem;
 }
 
