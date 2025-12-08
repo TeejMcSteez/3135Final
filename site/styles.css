@@ -1,204 +1,162 @@
-/* Main Styles */
+/* TODO: Add tertiary color for dynamic options (Ex: --bg-outside: var(--bg-light-1) -> override in prefer color scheme */
 :root {
-    --bg-current: var(--bg-light-0);
+  --bg-light-0: #ffffff;
+  --bg-dark-0:  #121212;
+  --bg-dark-2:  #1e1e1e;
+  --bg-dark-3:  #333333;
+
+  --bg-current: var(--bg-light-0);
 }
 
 body {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    margin: 0rem;
-    padding: 0rem;
-    height: 100%;
-    width: 100%;
-    background-color: var(--bg-current);    
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: var(--bg-current);
 }
 
-/*
-prefers-color-scheme returns the user requested color scheme either being light or dark
-Docs: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme 
-*/
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg-current: var(--bg-dark-0);
-    color: #fff;
-  }
-  body {
-    background-color: var(--bg-current);
-  }
-  #hamburger-content {
-    background-color: var(--bg-dark-2);
-  }
-  #hamburger-content a {
-    background-color: var(--bg-dark-3);
-
-  }
+  :root { --bg-current: var(--bg-dark-0); color: #fff; }
+  #hamburger-content { background-color: var(--bg-dark-2); }
+  #hamburger-content a { background-color: var(--bg-dark-3); }
 }
 
 @media (min-width: 992px) {
-    .portfolio-image {
-        width: 100%;
-        height: auto;
-    }
+  .portfolio-image { width: 100%; height: auto; }
 }
-
-
-/* Navbar Styles */
 
 #nav-component {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
 }
 
-#hamburger-menu {
-    margin: 1rem;
-}
+#hamburger-menu { margin: 1rem; }
 
 #hamburger-content {
-    display: none;
-    margin: 1rem;
-    padding: 1rem;
-    background-color: var(--bg-dark-2);
-    border-radius: 20px;
+  display: none;        
+  margin: 1rem;
+  padding: 1rem;
+  background-color: var(--bg-dark-2);
+  border-radius: 20px;
 }
 
 #hamburger-content a {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-decoration: none;
-    padding: 1rem;
-    color: white;
-    background-color: var(--bg-dark-3);
-    border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  padding: 1rem;
+  color: white;
+  background-color: var(--bg-dark-3);
+  border-radius: 20px;
 }
 
 #hamburger-button {
-    margin: 1rem;
-    padding: 1rem;
+  margin: 1rem;
+  padding: 1rem;
 }
 
 #hamburger-button span {
-    display:block;
-    margin: 2px; 
-    width: 24px; 
-    height: 3px; 
-    background-color: var(--bg-dark-3);
+  display: block;
+  margin: 2px;
+  width: 24px;
+  height: 3px;
+  background-color: var(--bg-dark-3);
 }
 
 #bar {
-    display: flex;
-    min-width: 100vw;
-    height: 2px;
-    background-color: var(--bg-dark-3);
+  display: flex;
+  min-width: 100vw;
+  height: 2px;
+  background-color: var(--bg-dark-3);
 }
-
-/* Landing Page Styles */
 
 #landing-main {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem;
-    margin: 2rem;
-    min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  margin: 2rem;
+  min-height: 50vh;
 }
 
-/* Contact Styles */
-
 #contact-page {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-items: center;
-    padding: 1rem;
-    margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  margin: 1rem;
 }
 
 #contact-page table {
-    width: 90vw;
-    border: 1px solid;
+  width: 90vw;
+  border: 1px solid;
 }
 
-#contact-page table tr th {
-    text-align: center;
-    padding: .5rem;
-
+#contact-page th,
+#contact-page td {
+  text-align: center;
+  padding: 0.5rem;
 }
-
-#contact-page table tr td {
-    text-align: center;
-    padding: .5rem;
-}
-
-/* Portfolio Styles */
 
 #portfolio-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 #portfolio-image {
-    border-radius: 20px;
-    padding: 1rem;
-    margin: 1rem
+  border-radius: 20px;
+  padding: 1rem;
+  margin: 1rem;
 }
 
 .fullscreen-image {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-width: 75%;
-    min-height: 75%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 75%;
+  min-height: 75%;
 }
 
-/* Terms of Service Styles */
 #tos-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 2rem;
-    margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin: 2rem;
 }
-
-/* Price Styles */
 
 #price-table {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 #price-table table {
-    width: 90vw;
-    border: 1px solid;
+  width: 90vw;
+  border: 1px solid;
 }
 
-#price-table table tr th {
-    text-align: center;
-    padding: .5rem;
-
+#price-table th,
+#price-table td {
+  text-align: center;
+  padding: 0.5rem;
 }
-
-#price-table table tr td {
-    text-align: center;
-    padding: .5rem;
-}
-
-/* Footer Styles */
 
 #footer {
-    display: flex;
-    justify-content: center;
-    align-items: end;
-    padding: 1rem;
-    margin: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;   
+  padding: 1rem;
+  margin: 1rem;
 }

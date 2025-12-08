@@ -25,21 +25,30 @@ const FALLBACK_DARK = "rgb(60, 81, 103)";
 const FALLBACK_LIGHT = "rgba(255, 0, 234, 0.449)";
 
 export async function initPalettes(lightQuery, darkQuery) {
-  const lightColours = await getPalletes(lightQuery);
+  try {
+    const lightColours = await getPalletes(lightQuery);
 
-  if (lightColours.length) {
-    applyPalette(lightColours, `${COLOR_VAR_PREFIX}light-`);
-  } else {
+    if (lightColours.length) {
+      applyPalette(lightColours, `${COLOR_VAR_PREFIX}light-`);
+    } else {
+      setVar(`${COLOR_VAR_PREFIX}light-0`, FALLBACK_LIGHT);
+    }
+  } catch (err) {
     setVar(`${COLOR_VAR_PREFIX}light-0`, FALLBACK_LIGHT);
+    console.warn("Error occured", err, "Defaulting to fallback colors");
   }
 
-  const darkColours = await getPalletes(darkQuery);
+  try {
+    const darkColours = await getPalletes(darkQuery);
 
-  if (darkColours.length) {
-    applyPalette(darkColours, `${COLOR_VAR_PREFIX}dark-`);
-  } else {
+    if (darkColours.length) {
+      applyPalette(darkColours, `${COLOR_VAR_PREFIX}dark-`);
+    } else {
+      setVar(`${COLOR_VAR_PREFIX}dark-0`, FALLBACK_DARK);
+    }
+  } catch (err) {
     setVar(`${COLOR_VAR_PREFIX}dark-0`, FALLBACK_DARK);
+    console.warn("Error occured", err, "Defaulting to fallback colors");
   }
 
-  setVar(`${COLOR_VAR_PREFIX}current`, '--bg-light-0');
 }
