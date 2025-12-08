@@ -32,11 +32,13 @@ Pricing page for booking types as well as a header saying contact the photograph
 
 ![Pricing Page](image-5.png)
 
-### Challenges
+### Third-Party API's
 
-1. Cohesive theming for light/dark users.
-2. Image loading flow for portfolio page
-3. Heavy styling
-    - Cleaner tables
-    - Smaller niche touches (header bars, rounded edges, etc.)
-    - Reactive dropdown menu based on requested theme (currently it is one theme for both light and dark)
+1. [API AllOrigins](https://api.allorigins.win/api)
+    - Use to wrap free API request with an Allow-Cross-Origin header
+2. [Color Magic](https://colormagic.app)
+    - Uses AI to return a random color palette based on a prompt used to randomly generate layout colors for the website
+
+## Result
+
+Client wanted a basic site to display information about their photography buisiness. This allows them to do so while maintaining a dynamic and fun UI for the user as everytime one visits the site it will look slightly different no matter what.
